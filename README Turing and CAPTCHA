@@ -1,0 +1,71 @@
+Turing Test : 
+The Turing Test, proposed by Alan Turing, is used to evaluate whether a machine can exhibit intelligent behavior indistinguishable from that of a human.
+
+Architecture : 
+Human Judge
+      │
+Conversation Interface
+      │
+Conversation Manager
+      │
+ ┌──────────────┴──────────────┐
+Human Participant           AI System
+Components
+
+User Interface : 
+A chat interface through which the judge communicates.
+
+Conversation Manager : 
+Routes messages between participants.
+
+Human Participant : 
+A real person responding to queries.
+
+AI Agent : 
+A program capable of generating intelligent responses.
+
+Judge Module : 
+Determines whether responses come from a human or machine.
+
+Working : 
+The judge communicates with two participants.
+One participant is human and the other is an AI system.
+The judge asks questions through the interface.
+If the judge cannot reliably distinguish the AI from the human, the AI is said to pass the Turing Test.
+
+CAPTCHA : 
+
+CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart) is used to distinguish humans from automated bots.
+
+Architecture: 
+User Request
+     │
+CAPTCHA Generator
+     │
+Challenge (Image/Text Puzzle)
+     │
+User Input
+     │
+Verification Module
+     │
+Access Granted / Access Denied
+Components
+
+CAPTCHA Generator : 
+Generates distorted text or puzzles.
+
+Challenge Delivery Module : 
+Displays the CAPTCHA challenge to the user.
+
+User Response Module : 
+Accepts the user's input.
+
+Verification System : 
+Validates the response.
+
+Working : 
+A user attempts to access a system.
+A CAPTCHA challenge is generated.
+The user attempts to solve the challenge.
+The system verifies the answer.
+If correct, access is granted; otherwise access is denied.
